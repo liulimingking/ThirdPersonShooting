@@ -3,6 +3,9 @@ DerivedDataCache/*
 Intermediate/*
 Saved/*
 Build/*
+Content/StarterContent/*
+Content/LightingExamples/*
+.idea/*
 .vs/
 *.sln
 *.db
